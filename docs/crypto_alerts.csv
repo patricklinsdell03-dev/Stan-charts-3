@@ -1,265 +1,277 @@
 ticker,type,price,why
-INJ-USD,BUY STOP,9.7182,"breakout trigger, above the base pivot"
-INJ-USD,BUY LIMIT,9.3739,"pullback entry, old resistance acting as support"
-INJ-USD,STOP LOSS,6.8027,"initial stop, below base support and the 30 week average"
-INJ-USD,BREAKEVEN,11.9048,move the stop to entry here
-INJ-USD,TARGET 1,15.8563,"measured move, sell part of the position (2.11R)"
-INJ-USD,TARGET 2,21.0422,second measured move (3.88R)
-LTC-USD,BUY STOP,76.7642,"breakout trigger, above the base pivot"
+LTC-USD,BUY STOP,76.7709,"breakout trigger, above the base pivot"
 LTC-USD,BUY LIMIT,74.9098,"pullback entry, old resistance acting as support"
-LTC-USD,STOP LOSS,53.735,"initial stop, below base support and the 30 week average"
-LTC-USD,BREAKEVEN,94.0362,move the stop to entry here
+LTC-USD,STOP LOSS,53.7396,"initial stop, below base support and the 30 week average"
+LTC-USD,BREAKEVEN,94.0444,move the stop to entry here
 LTC-USD,TARGET 1,110.4324,"measured move, sell part of the position (1.46R)"
 LTC-USD,TARGET 2,138.8505,second measured move (2.7R)
-SOL-USD,BUY STOP,127.7909,"breakout trigger, above the base pivot"
-SOL-USD,BUY LIMIT,124.6174,"pullback entry, old resistance acting as support"
-SOL-USD,STOP LOSS,89.4536,"initial stop, below base support and the 30 week average"
-SOL-USD,BREAKEVEN,156.5439,move the stop to entry here
-SOL-USD,TARGET 1,188.82,"measured move, sell part of the position (1.59R)"
-SOL-USD,TARGET 2,240.1822,second measured move (2.93R)
 VET-USD,BUY STOP,0.0102,"breakout trigger, above the base pivot"
 VET-USD,BUY LIMIT,0.0099,"pullback entry, old resistance acting as support"
 VET-USD,STOP LOSS,0.0071,"initial stop, below base support and the 30 week average"
 VET-USD,BREAKEVEN,0.0125,move the stop to entry here
 VET-USD,TARGET 1,0.0155,"measured move, sell part of the position (1.74R)"
 VET-USD,TARGET 2,0.02,second measured move (3.21R)
-AAVE-USD,BUY STOP,193.1898,"breakout trigger, above the base pivot"
+INJ-USD,BUY STOP,9.7264,"breakout trigger, above the base pivot"
+INJ-USD,BUY LIMIT,9.3739,"pullback entry, old resistance acting as support"
+INJ-USD,STOP LOSS,6.8085,"initial stop, below base support and the 30 week average"
+INJ-USD,BREAKEVEN,11.9148,move the stop to entry here
+INJ-USD,TARGET 1,15.5735,"measured move, sell part of the position (2.0R)"
+INJ-USD,TARGET 2,20.5333,second measured move (3.7R)
+SOL-USD,BUY STOP,127.7477,"breakout trigger, above the base pivot"
+SOL-USD,BUY LIMIT,124.6174,"pullback entry, old resistance acting as support"
+SOL-USD,STOP LOSS,89.4234,"initial stop, below base support and the 30 week average"
+SOL-USD,BREAKEVEN,156.491,move the stop to entry here
+SOL-USD,TARGET 1,188.82,"measured move, sell part of the position (1.59R)"
+SOL-USD,TARGET 2,240.1822,second measured move (2.93R)
+AAVE-USD,BUY STOP,193.1706,"breakout trigger, above the base pivot"
 AAVE-USD,BUY LIMIT,187.2941,"pullback entry, old resistance acting as support"
-AAVE-USD,STOP LOSS,135.2328,"initial stop, below base support and the 30 week average"
-AAVE-USD,BREAKEVEN,236.6574,move the stop to entry here
+AAVE-USD,STOP LOSS,135.2194,"initial stop, below base support and the 30 week average"
+AAVE-USD,BREAKEVEN,236.634,move the stop to entry here
 AAVE-USD,TARGET 1,316.5411,"measured move, sell part of the position (2.13R)"
 AAVE-USD,TARGET 2,419.9387,second measured move (3.91R)
-NEAR-USD,BUY STOP,6.159,"breakout trigger, above the base pivot"
+NEAR-USD,BUY STOP,6.161,"breakout trigger, above the base pivot"
 NEAR-USD,BUY LIMIT,5.9628,"pullback entry, old resistance acting as support"
-NEAR-USD,STOP LOSS,4.3113,"initial stop, below base support and the 30 week average"
-NEAR-USD,BREAKEVEN,7.5447,move the stop to entry here
-NEAR-USD,TARGET 1,10.678,"measured move, sell part of the position (2.45R)"
-NEAR-USD,TARGET 2,14.4502,second measured move (4.49R)
-LINK-USD,BUY STOP,16.1669,"breakout trigger, above the base pivot"
+NEAR-USD,STOP LOSS,4.3127,"initial stop, below base support and the 30 week average"
+NEAR-USD,BREAKEVEN,7.5472,move the stop to entry here
+NEAR-USD,TARGET 1,10.678,"measured move, sell part of the position (2.44R)"
+NEAR-USD,TARGET 2,14.4502,second measured move (4.48R)
+LINK-USD,BUY STOP,16.1605,"breakout trigger, above the base pivot"
 LINK-USD,BUY LIMIT,15.7439,"pullback entry, old resistance acting as support"
-LINK-USD,STOP LOSS,11.3168,"initial stop, below base support and the 30 week average"
-LINK-USD,BREAKEVEN,19.8045,move the stop to entry here
+LINK-USD,STOP LOSS,11.3124,"initial stop, below base support and the 30 week average"
+LINK-USD,BREAKEVEN,19.7967,move the stop to entry here
 LINK-USD,TARGET 1,24.4655,"measured move, sell part of the position (1.71R)"
 LINK-USD,TARGET 2,31.4427,second measured move (3.15R)
+ARB-USD,BUY STOP,0.0008,"breakout trigger, above the base pivot"
+ARB-USD,BUY LIMIT,0.0008,"pullback entry, old resistance acting as support"
+ARB-USD,STOP LOSS,0.0006,"initial stop, below base support and the 30 week average"
+ARB-USD,BREAKEVEN,0.0008,move the stop to entry here
+ARB-USD,TARGET 1,0.0009,"measured move, sell part of the position (0.89R)"
+ARB-USD,TARGET 2,0.001,second measured move (1.66R)
 TRX-USD,BUY STOP,0.3808,"breakout trigger, above the base pivot"
 TRX-USD,BUY LIMIT,0.3763,"pullback entry, old resistance acting as support"
-TRX-USD,STOP LOSS,0.2978,"initial stop, below base support and the 30 week average"
-TRX-USD,BREAKEVEN,0.4432,move the stop to entry here
-TRX-USD,TARGET 1,0.4509,"measured move, sell part of the position (0.84R)"
-TRX-USD,TARGET 2,0.5106,second measured move (1.56R)
-BTC-USD,SELL STOP,56084.1509,"breakout trigger, below the base pivot"
-BTC-USD,SELL LIMIT,57747.7656,"pullback entry, old support acting as resistance"
-BTC-USD,STOP LOSS,72909.3961,"initial stop, above base resistance and the 30 week average"
-BTC-USD,BREAKEVEN,43465.2169,move the stop to entry here
-BTC-USD,TARGET 1,28131.7734,"measured move, sell part of the position (1.66R)"
-BTC-USD,TARGET 2,4438.9797,second measured move (3.07R)
-ARB-USD,SELL STOP,0.0006,"breakout trigger, below the base pivot"
-ARB-USD,SELL LIMIT,0.0006,"pullback entry, old support acting as resistance"
-ARB-USD,STOP LOSS,0.0007,"initial stop, above base resistance and the 30 week average"
-ARB-USD,BREAKEVEN,0.0005,move the stop to entry here
-ARB-USD,TARGET 1,0.0003,"measured move, sell part of the position (3.6R)"
-ARB-USD,TARGET 2,0.0001,second measured move (6.57R)
-ICP-USD,BUY STOP,4.1957,"breakout trigger, above the base pivot"
-ICP-USD,BUY LIMIT,4.0723,"pullback entry, old resistance acting as support"
-ICP-USD,STOP LOSS,2.937,"initial stop, below base support and the 30 week average"
-ICP-USD,BREAKEVEN,5.1397,move the stop to entry here
-ICP-USD,TARGET 1,8.2088,"measured move, sell part of the position (3.19R)"
-ICP-USD,TARGET 2,11.5181,second measured move (5.82R)
-XLM-USD,BUY STOP,0.304,"breakout trigger, above the base pivot"
-XLM-USD,BUY LIMIT,0.2966,"pullback entry, old resistance acting as support"
-XLM-USD,STOP LOSS,0.2128,"initial stop, below base support and the 30 week average"
-XLM-USD,BREAKEVEN,0.3724,move the stop to entry here
-XLM-USD,TARGET 1,0.5315,"measured move, sell part of the position (2.49R)"
-XLM-USD,TARGET 2,0.7194,second measured move (4.55R)
-SUI20947-USD,SELL STOP,0.5939,"breakout trigger, below the base pivot"
+TRX-USD,STOP LOSS,0.2944,"initial stop, below base support and the 30 week average"
+TRX-USD,BREAKEVEN,0.4456,move the stop to entry here
+TRX-USD,TARGET 1,0.4509,"measured move, sell part of the position (0.81R)"
+TRX-USD,TARGET 2,0.5106,second measured move (1.5R)
+SUI20947-USD,SELL STOP,0.5945,"breakout trigger, below the base pivot"
 SUI20947-USD,SELL LIMIT,0.6393,"pullback entry, old support acting as resistance"
-SUI20947-USD,STOP LOSS,0.7721,"initial stop, above base resistance and the 30 week average"
-SUI20947-USD,BREAKEVEN,0.4603,move the stop to entry here
+SUI20947-USD,STOP LOSS,0.7729,"initial stop, above base resistance and the 30 week average"
+SUI20947-USD,BREAKEVEN,0.4607,move the stop to entry here
 SUI20947-USD,TARGET 1,0.032,"measured move, sell part of the position (3.15R)"
 SUI20947-USD,TARGET 2,0.016,second measured move (3.24R)
-ADA-USD,SELL STOP,0.1289,"breakout trigger, below the base pivot"
+BTC-USD,SELL STOP,56016.2835,"breakout trigger, below the base pivot"
+BTC-USD,SELL LIMIT,57747.7656,"pullback entry, old support acting as resistance"
+BTC-USD,STOP LOSS,72821.1685,"initial stop, above base resistance and the 30 week average"
+BTC-USD,BREAKEVEN,43412.6197,move the stop to entry here
+BTC-USD,TARGET 1,28131.7734,"measured move, sell part of the position (1.66R)"
+BTC-USD,TARGET 2,4438.9797,second measured move (3.07R)
+ADA-USD,SELL STOP,0.1292,"breakout trigger, below the base pivot"
 ADA-USD,SELL LIMIT,0.1387,"pullback entry, old support acting as resistance"
-ADA-USD,STOP LOSS,0.1676,"initial stop, above base resistance and the 30 week average"
-ADA-USD,BREAKEVEN,0.0999,move the stop to entry here
+ADA-USD,STOP LOSS,0.168,"initial stop, above base resistance and the 30 week average"
+ADA-USD,BREAKEVEN,0.1001,move the stop to entry here
 ADA-USD,TARGET 1,0.0069,"measured move, sell part of the position (3.15R)"
 ADA-USD,TARGET 2,0.0035,second measured move (3.24R)
-ETH-USD,SELL STOP,1439.2377,"breakout trigger, below the base pivot"
-ETH-USD,SELL LIMIT,1506.5057,"pullback entry, old support acting as resistance"
-ETH-USD,STOP LOSS,1871.0089,"initial stop, above base resistance and the 30 week average"
-ETH-USD,BREAKEVEN,1115.4092,move the stop to entry here
-ETH-USD,TARGET 1,207.5125,"measured move, sell part of the position (2.85R)"
-ETH-USD,TARGET 2,37.6626,second measured move (3.25R)
-DOT-USD,SELL STOP,0.6792,"breakout trigger, below the base pivot"
-DOT-USD,SELL LIMIT,0.7278,"pullback entry, old support acting as resistance"
-DOT-USD,STOP LOSS,0.8829,"initial stop, above base resistance and the 30 week average"
-DOT-USD,BREAKEVEN,0.5264,move the stop to entry here
-DOT-USD,TARGET 1,0.0364,"measured move, sell part of the position (3.15R)"
-DOT-USD,TARGET 2,0.0182,second measured move (3.24R)
-ATOM-USD,SELL STOP,1.1493,"breakout trigger, below the base pivot"
-ATOM-USD,SELL LIMIT,1.2151,"pullback entry, old support acting as resistance"
-ATOM-USD,STOP LOSS,1.494,"initial stop, above base resistance and the 30 week average"
-ATOM-USD,BREAKEVEN,0.8907,move the stop to entry here
-ATOM-USD,TARGET 1,0.142,"measured move, sell part of the position (2.92R)"
-ATOM-USD,TARGET 2,0.0304,second measured move (3.25R)
-OP-USD,BUY STOP,0.1881,"breakout trigger, above the base pivot"
-OP-USD,BUY LIMIT,0.1807,"pullback entry, old resistance acting as support"
-OP-USD,STOP LOSS,0.1316,"initial stop, below base support and the 30 week average"
-OP-USD,BREAKEVEN,0.2304,move the stop to entry here
-OP-USD,TARGET 1,0.2806,"measured move, sell part of the position (1.64R)"
-OP-USD,TARGET 2,0.3606,second measured move (3.06R)
-ALGO-USD,SELL STOP,0.0711,"breakout trigger, below the base pivot"
-ALGO-USD,SELL LIMIT,0.0758,"pullback entry, old support acting as resistance"
-ALGO-USD,STOP LOSS,0.0924,"initial stop, above base resistance and the 30 week average"
-ALGO-USD,BREAKEVEN,0.0551,move the stop to entry here
+ALGO-USD,SELL STOP,0.0705,"breakout trigger, below the base pivot"
+ALGO-USD,SELL LIMIT,0.0751,"pullback entry, old support acting as resistance"
+ALGO-USD,STOP LOSS,0.0917,"initial stop, above base resistance and the 30 week average"
+ALGO-USD,BREAKEVEN,0.0546,move the stop to entry here
 ALGO-USD,TARGET 1,0.0038,"measured move, sell part of the position (3.16R)"
 ALGO-USD,TARGET 2,0.0019,second measured move (3.24R)
-DOGE-USD,SELL STOP,0.0649,"breakout trigger, below the base pivot"
-DOGE-USD,SELL LIMIT,0.068,"pullback entry, old support acting as resistance"
-DOGE-USD,STOP LOSS,0.0843,"initial stop, above base resistance and the 30 week average"
-DOGE-USD,BREAKEVEN,0.0503,move the stop to entry here
-DOGE-USD,TARGET 1,0.0177,"measured move, sell part of the position (2.42R)"
-DOGE-USD,TARGET 2,0.0017,second measured move (3.25R)
-ETC-USD,SELL STOP,5.7315,"breakout trigger, below the base pivot"
-ETC-USD,SELL LIMIT,6.0184,"pullback entry, old support acting as resistance"
-ETC-USD,STOP LOSS,7.4509,"initial stop, above base resistance and the 30 week average"
-ETC-USD,BREAKEVEN,4.4419,move the stop to entry here
-ETC-USD,TARGET 1,1.6573,"measured move, sell part of the position (2.37R)"
-ETC-USD,TARGET 2,0.1505,second measured move (3.25R)
-FIL-USD,SELL STOP,0.5654,"breakout trigger, below the base pivot"
-FIL-USD,SELL LIMIT,0.614,"pullback entry, old support acting as resistance"
-FIL-USD,STOP LOSS,0.735,"initial stop, above base resistance and the 30 week average"
-FIL-USD,BREAKEVEN,0.4382,move the stop to entry here
-FIL-USD,TARGET 1,0.0307,"measured move, sell part of the position (3.15R)"
-FIL-USD,TARGET 2,0.0154,second measured move (3.24R)
-HBAR-USD,SELL STOP,0.0609,"breakout trigger, below the base pivot"
-HBAR-USD,SELL LIMIT,0.0643,"pullback entry, old support acting as resistance"
-HBAR-USD,STOP LOSS,0.0792,"initial stop, above base resistance and the 30 week average"
-HBAR-USD,BREAKEVEN,0.0472,move the stop to entry here
-HBAR-USD,TARGET 1,0.0032,"measured move, sell part of the position (3.16R)"
-HBAR-USD,TARGET 2,0.0016,second measured move (3.25R)
-AVAX-USD,SELL STOP,5.315,"breakout trigger, below the base pivot"
+ICP-USD,SELL STOP,1.8772,"breakout trigger, below the base pivot"
+ICP-USD,SELL LIMIT,2.004,"pullback entry, old support acting as resistance"
+ICP-USD,STOP LOSS,2.4403,"initial stop, above base resistance and the 30 week average"
+ICP-USD,BREAKEVEN,1.4548,move the stop to entry here
+ICP-USD,TARGET 1,0.1002,"measured move, sell part of the position (3.16R)"
+ICP-USD,TARGET 2,0.0501,second measured move (3.24R)
+XLM-USD,SELL STOP,0.124,"breakout trigger, below the base pivot"
+XLM-USD,SELL LIMIT,0.1312,"pullback entry, old support acting as resistance"
+XLM-USD,STOP LOSS,0.1612,"initial stop, above base resistance and the 30 week average"
+XLM-USD,BREAKEVEN,0.0961,move the stop to entry here
+XLM-USD,TARGET 1,0.0066,"measured move, sell part of the position (3.16R)"
+XLM-USD,TARGET 2,0.0033,second measured move (3.25R)
+AVAX-USD,SELL STOP,5.32,"breakout trigger, below the base pivot"
 AVAX-USD,SELL LIMIT,5.6936,"pullback entry, old support acting as resistance"
-AVAX-USD,STOP LOSS,6.9095,"initial stop, above base resistance and the 30 week average"
-AVAX-USD,BREAKEVEN,4.1191,move the stop to entry here
+AVAX-USD,STOP LOSS,6.916,"initial stop, above base resistance and the 30 week average"
+AVAX-USD,BREAKEVEN,4.123,move the stop to entry here
 AVAX-USD,TARGET 1,0.2847,"measured move, sell part of the position (3.15R)"
 AVAX-USD,TARGET 2,0.1423,second measured move (3.24R)
-XRP-USD,SELL STOP,0.9423,"breakout trigger, below the base pivot"
-XRP-USD,SELL LIMIT,0.9884,"pullback entry, old support acting as resistance"
-XRP-USD,STOP LOSS,1.225,"initial stop, above base resistance and the 30 week average"
-XRP-USD,BREAKEVEN,0.7303,move the stop to entry here
-XRP-USD,TARGET 1,0.2931,"measured move, sell part of the position (2.3R)"
-XRP-USD,TARGET 2,0.0247,second measured move (3.25R)
-BCH-USD,SELL STOP,169.6976,"breakout trigger, below the base pivot"
+ETC-USD,SELL STOP,5.3853,"breakout trigger, below the base pivot"
+ETC-USD,SELL LIMIT,5.6679,"pullback entry, old support acting as resistance"
+ETC-USD,STOP LOSS,7.0009,"initial stop, above base resistance and the 30 week average"
+ETC-USD,BREAKEVEN,4.1736,move the stop to entry here
+ETC-USD,TARGET 1,0.9563,"measured move, sell part of the position (2.74R)"
+ETC-USD,TARGET 2,0.1417,second measured move (3.25R)
+ATOM-USD,SELL STOP,1.1501,"breakout trigger, below the base pivot"
+ATOM-USD,SELL LIMIT,1.2151,"pullback entry, old support acting as resistance"
+ATOM-USD,STOP LOSS,1.4951,"initial stop, above base resistance and the 30 week average"
+ATOM-USD,BREAKEVEN,0.8913,move the stop to entry here
+ATOM-USD,TARGET 1,0.142,"measured move, sell part of the position (2.92R)"
+ATOM-USD,TARGET 2,0.0304,second measured move (3.25R)
+FIL-USD,SELL STOP,0.541,"breakout trigger, below the base pivot"
+FIL-USD,SELL LIMIT,0.5884,"pullback entry, old support acting as resistance"
+FIL-USD,STOP LOSS,0.7034,"initial stop, above base resistance and the 30 week average"
+FIL-USD,BREAKEVEN,0.4193,move the stop to entry here
+FIL-USD,TARGET 1,0.0294,"measured move, sell part of the position (3.15R)"
+FIL-USD,TARGET 2,0.0147,second measured move (3.24R)
+ETH-USD,SELL STOP,1438.2324,"breakout trigger, below the base pivot"
+ETH-USD,SELL LIMIT,1506.5057,"pullback entry, old support acting as resistance"
+ETH-USD,STOP LOSS,1869.7021,"initial stop, above base resistance and the 30 week average"
+ETH-USD,BREAKEVEN,1114.6301,move the stop to entry here
+ETH-USD,TARGET 1,207.5125,"measured move, sell part of the position (2.85R)"
+ETH-USD,TARGET 2,37.6626,second measured move (3.25R)
+DOGE-USD,SELL STOP,0.0526,"breakout trigger, below the base pivot"
+DOGE-USD,SELL LIMIT,0.0556,"pullback entry, old support acting as resistance"
+DOGE-USD,STOP LOSS,0.0684,"initial stop, above base resistance and the 30 week average"
+DOGE-USD,BREAKEVEN,0.0407,move the stop to entry here
+DOGE-USD,TARGET 1,0.0028,"measured move, sell part of the position (3.16R)"
+DOGE-USD,TARGET 2,0.0014,second measured move (3.25R)
+HBAR-USD,SELL STOP,0.0517,"breakout trigger, below the base pivot"
+HBAR-USD,SELL LIMIT,0.0551,"pullback entry, old support acting as resistance"
+HBAR-USD,STOP LOSS,0.0673,"initial stop, above base resistance and the 30 week average"
+HBAR-USD,BREAKEVEN,0.0401,move the stop to entry here
+HBAR-USD,TARGET 1,0.0028,"measured move, sell part of the position (3.16R)"
+HBAR-USD,TARGET 2,0.0014,second measured move (3.24R)
+DOT-USD,SELL STOP,0.6385,"breakout trigger, below the base pivot"
+DOT-USD,SELL LIMIT,0.6859,"pullback entry, old support acting as resistance"
+DOT-USD,STOP LOSS,0.8301,"initial stop, above base resistance and the 30 week average"
+DOT-USD,BREAKEVEN,0.4948,move the stop to entry here
+DOT-USD,TARGET 1,0.0343,"measured move, sell part of the position (3.15R)"
+DOT-USD,TARGET 2,0.0171,second measured move (3.24R)
+XRP-USD,SELL STOP,0.8494,"breakout trigger, below the base pivot"
+XRP-USD,SELL LIMIT,0.8946,"pullback entry, old support acting as resistance"
+XRP-USD,STOP LOSS,1.1042,"initial stop, above base resistance and the 30 week average"
+XRP-USD,BREAKEVEN,0.6583,move the stop to entry here
+XRP-USD,TARGET 1,0.1055,"measured move, sell part of the position (2.92R)"
+XRP-USD,TARGET 2,0.0224,second measured move (3.25R)
+BCH-USD,SELL STOP,169.9462,"breakout trigger, below the base pivot"
 BCH-USD,SELL LIMIT,181.2419,"pullback entry, old support acting as resistance"
-BCH-USD,STOP LOSS,220.6069,"initial stop, above base resistance and the 30 week average"
-BCH-USD,BREAKEVEN,131.5157,move the stop to entry here
+BCH-USD,STOP LOSS,220.9301,"initial stop, above base resistance and the 30 week average"
+BCH-USD,BREAKEVEN,131.7083,move the stop to entry here
 BCH-USD,TARGET 1,9.0621,"measured move, sell part of the position (3.16R)"
 BCH-USD,TARGET 2,4.531,second measured move (3.24R)
-DOGE-USD,SELL STOP,0.0649,"breakout trigger, below the base pivot"
-DOGE-USD,SELL LIMIT,0.068,"pullback entry, old support acting as resistance"
-DOGE-USD,STOP LOSS,0.0843,"initial stop, above base resistance and the 30 week average"
-DOGE-USD,BREAKEVEN,0.0503,move the stop to entry here
-DOGE-USD,TARGET 1,0.0177,"measured move, sell part of the position (2.42R)"
-DOGE-USD,TARGET 2,0.0017,second measured move (3.25R)
-ETC-USD,SELL STOP,5.7315,"breakout trigger, below the base pivot"
-ETC-USD,SELL LIMIT,6.0184,"pullback entry, old support acting as resistance"
-ETC-USD,STOP LOSS,7.4509,"initial stop, above base resistance and the 30 week average"
-ETC-USD,BREAKEVEN,4.4419,move the stop to entry here
-ETC-USD,TARGET 1,1.6573,"measured move, sell part of the position (2.37R)"
-ETC-USD,TARGET 2,0.1505,second measured move (3.25R)
-FIL-USD,SELL STOP,0.5654,"breakout trigger, below the base pivot"
-FIL-USD,SELL LIMIT,0.614,"pullback entry, old support acting as resistance"
-FIL-USD,STOP LOSS,0.735,"initial stop, above base resistance and the 30 week average"
-FIL-USD,BREAKEVEN,0.4382,move the stop to entry here
-FIL-USD,TARGET 1,0.0307,"measured move, sell part of the position (3.15R)"
-FIL-USD,TARGET 2,0.0154,second measured move (3.24R)
-XRP-USD,SELL STOP,0.9423,"breakout trigger, below the base pivot"
-XRP-USD,SELL LIMIT,0.9884,"pullback entry, old support acting as resistance"
-XRP-USD,STOP LOSS,1.225,"initial stop, above base resistance and the 30 week average"
-XRP-USD,BREAKEVEN,0.7303,move the stop to entry here
-XRP-USD,TARGET 1,0.2931,"measured move, sell part of the position (2.3R)"
-XRP-USD,TARGET 2,0.0247,second measured move (3.25R)
-HBAR-USD,SELL STOP,0.0609,"breakout trigger, below the base pivot"
-HBAR-USD,SELL LIMIT,0.0643,"pullback entry, old support acting as resistance"
-HBAR-USD,STOP LOSS,0.0792,"initial stop, above base resistance and the 30 week average"
-HBAR-USD,BREAKEVEN,0.0472,move the stop to entry here
-HBAR-USD,TARGET 1,0.0032,"measured move, sell part of the position (3.16R)"
-HBAR-USD,TARGET 2,0.0016,second measured move (3.25R)
-TRX-USD,BUY STOP,0.3808,"breakout trigger, above the base pivot"
-TRX-USD,BUY LIMIT,0.3763,"pullback entry, old resistance acting as support"
-TRX-USD,STOP LOSS,0.2978,"initial stop, below base support and the 30 week average"
-TRX-USD,BREAKEVEN,0.4432,move the stop to entry here
-TRX-USD,TARGET 1,0.4509,"measured move, sell part of the position (0.84R)"
-TRX-USD,TARGET 2,0.5106,second measured move (1.56R)
-ALGO-USD,SELL STOP,0.0711,"breakout trigger, below the base pivot"
-ALGO-USD,SELL LIMIT,0.0758,"pullback entry, old support acting as resistance"
-ALGO-USD,STOP LOSS,0.0924,"initial stop, above base resistance and the 30 week average"
-ALGO-USD,BREAKEVEN,0.0551,move the stop to entry here
-ALGO-USD,TARGET 1,0.0038,"measured move, sell part of the position (3.16R)"
-ALGO-USD,TARGET 2,0.0019,second measured move (3.24R)
-ATOM-USD,SELL STOP,1.1493,"breakout trigger, below the base pivot"
+ETC-USD,SELL STOP,5.3853,"breakout trigger, below the base pivot"
+ETC-USD,SELL LIMIT,5.6679,"pullback entry, old support acting as resistance"
+ETC-USD,STOP LOSS,7.0009,"initial stop, above base resistance and the 30 week average"
+ETC-USD,BREAKEVEN,4.1736,move the stop to entry here
+ETC-USD,TARGET 1,0.9563,"measured move, sell part of the position (2.74R)"
+ETC-USD,TARGET 2,0.1417,second measured move (3.25R)
+XRP-USD,SELL STOP,0.8494,"breakout trigger, below the base pivot"
+XRP-USD,SELL LIMIT,0.8946,"pullback entry, old support acting as resistance"
+XRP-USD,STOP LOSS,1.1042,"initial stop, above base resistance and the 30 week average"
+XRP-USD,BREAKEVEN,0.6583,move the stop to entry here
+XRP-USD,TARGET 1,0.1055,"measured move, sell part of the position (2.92R)"
+XRP-USD,TARGET 2,0.0224,second measured move (3.25R)
+DOGE-USD,SELL STOP,0.0526,"breakout trigger, below the base pivot"
+DOGE-USD,SELL LIMIT,0.0556,"pullback entry, old support acting as resistance"
+DOGE-USD,STOP LOSS,0.0684,"initial stop, above base resistance and the 30 week average"
+DOGE-USD,BREAKEVEN,0.0407,move the stop to entry here
+DOGE-USD,TARGET 1,0.0028,"measured move, sell part of the position (3.16R)"
+DOGE-USD,TARGET 2,0.0014,second measured move (3.25R)
+FIL-USD,SELL STOP,0.541,"breakout trigger, below the base pivot"
+FIL-USD,SELL LIMIT,0.5884,"pullback entry, old support acting as resistance"
+FIL-USD,STOP LOSS,0.7034,"initial stop, above base resistance and the 30 week average"
+FIL-USD,BREAKEVEN,0.4193,move the stop to entry here
+FIL-USD,TARGET 1,0.0294,"measured move, sell part of the position (3.15R)"
+FIL-USD,TARGET 2,0.0147,second measured move (3.24R)
+ATOM-USD,SELL STOP,1.1501,"breakout trigger, below the base pivot"
 ATOM-USD,SELL LIMIT,1.2151,"pullback entry, old support acting as resistance"
-ATOM-USD,STOP LOSS,1.494,"initial stop, above base resistance and the 30 week average"
-ATOM-USD,BREAKEVEN,0.8907,move the stop to entry here
+ATOM-USD,STOP LOSS,1.4951,"initial stop, above base resistance and the 30 week average"
+ATOM-USD,BREAKEVEN,0.8913,move the stop to entry here
 ATOM-USD,TARGET 1,0.142,"measured move, sell part of the position (2.92R)"
 ATOM-USD,TARGET 2,0.0304,second measured move (3.25R)
-SUI20947-USD,SELL STOP,0.5939,"breakout trigger, below the base pivot"
+HBAR-USD,SELL STOP,0.0517,"breakout trigger, below the base pivot"
+HBAR-USD,SELL LIMIT,0.0551,"pullback entry, old support acting as resistance"
+HBAR-USD,STOP LOSS,0.0673,"initial stop, above base resistance and the 30 week average"
+HBAR-USD,BREAKEVEN,0.0401,move the stop to entry here
+HBAR-USD,TARGET 1,0.0028,"measured move, sell part of the position (3.16R)"
+HBAR-USD,TARGET 2,0.0014,second measured move (3.24R)
+DOT-USD,SELL STOP,0.6385,"breakout trigger, below the base pivot"
+DOT-USD,SELL LIMIT,0.6859,"pullback entry, old support acting as resistance"
+DOT-USD,STOP LOSS,0.8301,"initial stop, above base resistance and the 30 week average"
+DOT-USD,BREAKEVEN,0.4948,move the stop to entry here
+DOT-USD,TARGET 1,0.0343,"measured move, sell part of the position (3.15R)"
+DOT-USD,TARGET 2,0.0171,second measured move (3.24R)
+ICP-USD,SELL STOP,1.8772,"breakout trigger, below the base pivot"
+ICP-USD,SELL LIMIT,2.004,"pullback entry, old support acting as resistance"
+ICP-USD,STOP LOSS,2.4403,"initial stop, above base resistance and the 30 week average"
+ICP-USD,BREAKEVEN,1.4548,move the stop to entry here
+ICP-USD,TARGET 1,0.1002,"measured move, sell part of the position (3.16R)"
+ICP-USD,TARGET 2,0.0501,second measured move (3.24R)
+XLM-USD,SELL STOP,0.124,"breakout trigger, below the base pivot"
+XLM-USD,SELL LIMIT,0.1312,"pullback entry, old support acting as resistance"
+XLM-USD,STOP LOSS,0.1612,"initial stop, above base resistance and the 30 week average"
+XLM-USD,BREAKEVEN,0.0961,move the stop to entry here
+XLM-USD,TARGET 1,0.0066,"measured move, sell part of the position (3.16R)"
+XLM-USD,TARGET 2,0.0033,second measured move (3.25R)
+SUI20947-USD,SELL STOP,0.5945,"breakout trigger, below the base pivot"
 SUI20947-USD,SELL LIMIT,0.6393,"pullback entry, old support acting as resistance"
-SUI20947-USD,STOP LOSS,0.7721,"initial stop, above base resistance and the 30 week average"
-SUI20947-USD,BREAKEVEN,0.4603,move the stop to entry here
+SUI20947-USD,STOP LOSS,0.7729,"initial stop, above base resistance and the 30 week average"
+SUI20947-USD,BREAKEVEN,0.4607,move the stop to entry here
 SUI20947-USD,TARGET 1,0.032,"measured move, sell part of the position (3.15R)"
 SUI20947-USD,TARGET 2,0.016,second measured move (3.24R)
-LTC-USD,BUY STOP,76.7642,"breakout trigger, above the base pivot"
+LTC-USD,BUY STOP,76.7709,"breakout trigger, above the base pivot"
 LTC-USD,BUY LIMIT,74.9098,"pullback entry, old resistance acting as support"
-LTC-USD,STOP LOSS,53.735,"initial stop, below base support and the 30 week average"
-LTC-USD,BREAKEVEN,94.0362,move the stop to entry here
+LTC-USD,STOP LOSS,53.7396,"initial stop, below base support and the 30 week average"
+LTC-USD,BREAKEVEN,94.0444,move the stop to entry here
 LTC-USD,TARGET 1,110.4324,"measured move, sell part of the position (1.46R)"
 LTC-USD,TARGET 2,138.8505,second measured move (2.7R)
-BTC-USD,SELL STOP,56084.1509,"breakout trigger, below the base pivot"
+ALGO-USD,SELL STOP,0.0705,"breakout trigger, below the base pivot"
+ALGO-USD,SELL LIMIT,0.0751,"pullback entry, old support acting as resistance"
+ALGO-USD,STOP LOSS,0.0917,"initial stop, above base resistance and the 30 week average"
+ALGO-USD,BREAKEVEN,0.0546,move the stop to entry here
+ALGO-USD,TARGET 1,0.0038,"measured move, sell part of the position (3.16R)"
+ALGO-USD,TARGET 2,0.0019,second measured move (3.24R)
+BTC-USD,SELL STOP,56016.2835,"breakout trigger, below the base pivot"
 BTC-USD,SELL LIMIT,57747.7656,"pullback entry, old support acting as resistance"
-BTC-USD,STOP LOSS,72909.3961,"initial stop, above base resistance and the 30 week average"
-BTC-USD,BREAKEVEN,43465.2169,move the stop to entry here
+BTC-USD,STOP LOSS,72821.1685,"initial stop, above base resistance and the 30 week average"
+BTC-USD,BREAKEVEN,43412.6197,move the stop to entry here
 BTC-USD,TARGET 1,28131.7734,"measured move, sell part of the position (1.66R)"
 BTC-USD,TARGET 2,4438.9797,second measured move (3.07R)
-SOL-USD,BUY STOP,127.7909,"breakout trigger, above the base pivot"
-SOL-USD,BUY LIMIT,124.6174,"pullback entry, old resistance acting as support"
-SOL-USD,STOP LOSS,89.4536,"initial stop, below base support and the 30 week average"
-SOL-USD,BREAKEVEN,156.5439,move the stop to entry here
-SOL-USD,TARGET 1,188.82,"measured move, sell part of the position (1.59R)"
-SOL-USD,TARGET 2,240.1822,second measured move (2.93R)
-ETH-USD,SELL STOP,1439.2377,"breakout trigger, below the base pivot"
+ETH-USD,SELL STOP,1438.2324,"breakout trigger, below the base pivot"
 ETH-USD,SELL LIMIT,1506.5057,"pullback entry, old support acting as resistance"
-ETH-USD,STOP LOSS,1871.0089,"initial stop, above base resistance and the 30 week average"
-ETH-USD,BREAKEVEN,1115.4092,move the stop to entry here
+ETH-USD,STOP LOSS,1869.7021,"initial stop, above base resistance and the 30 week average"
+ETH-USD,BREAKEVEN,1114.6301,move the stop to entry here
 ETH-USD,TARGET 1,207.5125,"measured move, sell part of the position (2.85R)"
 ETH-USD,TARGET 2,37.6626,second measured move (3.25R)
-VET-USD,BUY STOP,0.0102,"breakout trigger, above the base pivot"
-VET-USD,BUY LIMIT,0.0099,"pullback entry, old resistance acting as support"
-VET-USD,STOP LOSS,0.0071,"initial stop, below base support and the 30 week average"
-VET-USD,BREAKEVEN,0.0125,move the stop to entry here
-VET-USD,TARGET 1,0.0155,"measured move, sell part of the position (1.74R)"
-VET-USD,TARGET 2,0.02,second measured move (3.21R)
-AVAX-USD,SELL STOP,5.315,"breakout trigger, below the base pivot"
+AVAX-USD,SELL STOP,5.32,"breakout trigger, below the base pivot"
 AVAX-USD,SELL LIMIT,5.6936,"pullback entry, old support acting as resistance"
-AVAX-USD,STOP LOSS,6.9095,"initial stop, above base resistance and the 30 week average"
-AVAX-USD,BREAKEVEN,4.1191,move the stop to entry here
+AVAX-USD,STOP LOSS,6.916,"initial stop, above base resistance and the 30 week average"
+AVAX-USD,BREAKEVEN,4.123,move the stop to entry here
 AVAX-USD,TARGET 1,0.2847,"measured move, sell part of the position (3.15R)"
 AVAX-USD,TARGET 2,0.1423,second measured move (3.24R)
-ICP-USD,BUY STOP,4.1957,"breakout trigger, above the base pivot"
-ICP-USD,BUY LIMIT,4.0723,"pullback entry, old resistance acting as support"
-ICP-USD,STOP LOSS,2.937,"initial stop, below base support and the 30 week average"
-ICP-USD,BREAKEVEN,5.1397,move the stop to entry here
-ICP-USD,TARGET 1,8.2088,"measured move, sell part of the position (3.19R)"
-ICP-USD,TARGET 2,11.5181,second measured move (5.82R)
-LINK-USD,BUY STOP,16.1669,"breakout trigger, above the base pivot"
+SOL-USD,BUY STOP,127.7477,"breakout trigger, above the base pivot"
+SOL-USD,BUY LIMIT,124.6174,"pullback entry, old resistance acting as support"
+SOL-USD,STOP LOSS,89.4234,"initial stop, below base support and the 30 week average"
+SOL-USD,BREAKEVEN,156.491,move the stop to entry here
+SOL-USD,TARGET 1,188.82,"measured move, sell part of the position (1.59R)"
+SOL-USD,TARGET 2,240.1822,second measured move (2.93R)
+TRX-USD,BUY STOP,0.3808,"breakout trigger, above the base pivot"
+TRX-USD,BUY LIMIT,0.3763,"pullback entry, old resistance acting as support"
+TRX-USD,STOP LOSS,0.2944,"initial stop, below base support and the 30 week average"
+TRX-USD,BREAKEVEN,0.4456,move the stop to entry here
+TRX-USD,TARGET 1,0.4509,"measured move, sell part of the position (0.81R)"
+TRX-USD,TARGET 2,0.5106,second measured move (1.5R)
+LINK-USD,BUY STOP,16.1605,"breakout trigger, above the base pivot"
 LINK-USD,BUY LIMIT,15.7439,"pullback entry, old resistance acting as support"
-LINK-USD,STOP LOSS,11.3168,"initial stop, below base support and the 30 week average"
-LINK-USD,BREAKEVEN,19.8045,move the stop to entry here
+LINK-USD,STOP LOSS,11.3124,"initial stop, below base support and the 30 week average"
+LINK-USD,BREAKEVEN,19.7967,move the stop to entry here
 LINK-USD,TARGET 1,24.4655,"measured move, sell part of the position (1.71R)"
 LINK-USD,TARGET 2,31.4427,second measured move (3.15R)
-AAVE-USD,BUY STOP,193.1898,"breakout trigger, above the base pivot"
+AAVE-USD,BUY STOP,193.1706,"breakout trigger, above the base pivot"
 AAVE-USD,BUY LIMIT,187.2941,"pullback entry, old resistance acting as support"
-AAVE-USD,STOP LOSS,135.2328,"initial stop, below base support and the 30 week average"
-AAVE-USD,BREAKEVEN,236.6574,move the stop to entry here
+AAVE-USD,STOP LOSS,135.2194,"initial stop, below base support and the 30 week average"
+AAVE-USD,BREAKEVEN,236.634,move the stop to entry here
 AAVE-USD,TARGET 1,316.5411,"measured move, sell part of the position (2.13R)"
 AAVE-USD,TARGET 2,419.9387,second measured move (3.91R)
+NEAR-USD,BUY STOP,6.161,"breakout trigger, above the base pivot"
+NEAR-USD,BUY LIMIT,5.9628,"pullback entry, old resistance acting as support"
+NEAR-USD,STOP LOSS,4.3127,"initial stop, below base support and the 30 week average"
+NEAR-USD,BREAKEVEN,7.5472,move the stop to entry here
+NEAR-USD,TARGET 1,10.678,"measured move, sell part of the position (2.44R)"
+NEAR-USD,TARGET 2,14.4502,second measured move (4.48R)
+INJ-USD,BUY STOP,9.7264,"breakout trigger, above the base pivot"
+INJ-USD,BUY LIMIT,9.3739,"pullback entry, old resistance acting as support"
+INJ-USD,STOP LOSS,6.8085,"initial stop, below base support and the 30 week average"
+INJ-USD,BREAKEVEN,11.9148,move the stop to entry here
+INJ-USD,TARGET 1,15.5735,"measured move, sell part of the position (2.0R)"
+INJ-USD,TARGET 2,20.5333,second measured move (3.7R)

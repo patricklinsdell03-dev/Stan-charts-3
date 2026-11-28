@@ -291,6 +291,8 @@ AQB,Consumer Defensive,0
 AQMS,Industrials,0
 AQN,Utilities,0
 AQST,Healthcare,0
+ARAI,Technology,0
+ARAY,Healthcare,0
 ARBB,Technology,0
 ARCB,Industrials,0
 ARCC,Financial Services,0
@@ -416,6 +418,7 @@ AVR,Healthcare,0
 AVTX,Healthcare,0
 AVX,Technology,0
 AVXL,Healthcare,0
+AVZO,Healthcare,0
 AWF,Financial Services,0
 AWI,Industrials,0
 AWP,Financial Services,0
@@ -566,6 +569,7 @@ BIII,Financial Services,0
 BIO-B,Healthcare,0
 BIOA,Healthcare,0
 BIOT,Consumer Defensive,0
+BIP,Utilities,0
 BIPC,Utilities,0
 BIRD,Technology,0
 BIRK,Consumer Cyclical,0
@@ -944,6 +948,7 @@ CLST,Financial Services,0
 CLVT,Technology,0
 CLW,Basic Materials,0
 CLWT,Industrials,0
+CLYD,Healthcare,0
 CLYM,Healthcare,0
 CM,Financial Services,0
 CMBT,Energy,0
@@ -1473,6 +1478,7 @@ EVLV,Industrials,0
 EVMN,Healthcare,0
 EVN,Financial Services,0
 EVOX,Financial Services,0
+EVRL,Consumer Cyclical,0
 EVT,Financial Services,0
 EVTC,Technology,0
 EVTL,Industrials,0
@@ -1517,6 +1523,7 @@ FCCO,Financial Services,0
 FCDH,Communication Services,0
 FCEL,Industrials,0
 FCF,Financial Services,0
+FCHL,Consumer Defensive,0
 FCNCA,Financial Services,0
 FCPT,Real Estate,0
 FCRS,Financial Services,0
@@ -1707,6 +1714,7 @@ GBX,Industrials,0
 GCBC,Financial Services,0
 GCDT,Industrials,0
 GCGR,Financial Services,0
+GCL,Communication Services,0
 GCMG,Financial Services,0
 GCO,Consumer Cyclical,0
 GCT,Technology,0
@@ -2703,6 +2711,7 @@ MTEX,Consumer Defensive,0
 MTH,Consumer Cyclical,0
 MTNB,Healthcare,0
 MTNE,Financial Services,0
+MTRI,Healthcare,0
 MTRN,Basic Materials,0
 MTRX,Industrials,0
 MTUS,Basic Materials,0
@@ -2935,6 +2944,7 @@ OBDC,Financial Services,0
 OBE,Energy,0
 OBIO,Healthcare,0
 OBK,Financial Services,0
+OBMT,Financial Services,0
 OBT,Financial Services,0
 OBX,Healthcare,0
 OCC,Technology,0
@@ -2950,6 +2960,7 @@ ODTX,Healthcare,0
 ODYS,Technology,0
 OEC,Basic Materials,0
 OESX,Industrials,0
+OFAL,Industrials,0
 OFG,Financial Services,0
 OFIX,Healthcare,0
 OFLX,Industrials,0
@@ -4086,6 +4097,7 @@ VERA,Healthcare,0
 VERI,Technology,0
 VERU,Healthcare,0
 VERX,Technology,0
+VESI,Healthcare,0
 VET,Energy,0
 VFF,Consumer Defensive,0
 VFS,Consumer Cyclical,0

@@ -153,7 +153,6 @@ AII,"American Integrity Insurance Group, Inc. Common Stock",US,,USALL
 AIIO,Robo.ai Inc. - Class B Ordinary Shares,US,,USALL
 AIIR,Air Global PLC - Ordinary shares,US,,USALL
 AIM,AIM ImmunoTech Inc. Common Stock,US,,USALL
-AIMD,"Ainos, Inc. - Common Stock",US,,USALL
 AIN,Albany International Corporation Common Stock,US,,USALL
 AIOK,AI OKTO CORP. - Common Stock,US,,USALL
 AIOS,AIOS Tech Inc. - Class A Common Shares,US,,USALL
@@ -182,7 +181,6 @@ ALAB,"Astera Labs, Inc. - Common Stock",US,,USALL
 ALB,Albemarle Corporation Common Stock,US,,USALL
 ALC,Alcon Inc. Ordinary Shares,US,,USALL
 ALCO,"Alico, Inc. - Common Stock",US,,USALL
-ALDX,"Aldeyra Therapeutics, Inc. - Common Stock",US,,USALL
 ALEC,"Alector, Inc. - Common Stock",US,,USALL
 ALG,"Alamo Group, Inc. Common Stock",US,,USALL
 ALGM,"Allegro MicroSystems, Inc. - Common Stock",US,,USALL
@@ -322,6 +320,8 @@ AQMS,"Aqua Metals, Inc. - Common Stock",US,,USALL
 AQN,Algonquin Power & Utilities Corp. Common Shares,US,,USALL
 AQST,"Aquestive Therapeutics, Inc. - Common Stock",US,,USALL
 AR,Antero Resources Corporation Common Stock,US,,USALL
+ARAI,Arrive AI Inc. - Common Stock,US,,USALL
+ARAY,Accuray Incorporated - Common Stock,US,,USALL
 ARBB,ARB IOT Group Limited - Ordinary Shares,US,,USALL
 ARCB,ArcBest Corporation - Common Stock,US,,USALL
 ARCL,ARC Group Acquisition I Corp - Class A Ordinary Shares,US,,USALL
@@ -447,6 +447,7 @@ AVTX,"Avalo Therapeutics, Inc. - Common Stock",US,,USALL
 AVX,Avax One Technology Ltd. - Common Shares,US,,USALL
 AVXL,Anavex Life Sciences Corp. - Common Stock,US,,USALL
 AVY,Avery Dennison Corporation Common Stock,US,,USALL
+AVZO,"Avenzo Therapeutics, Inc. - Common Stock",US,,USALL
 AWI,Armstrong World Industries Inc Common Stock,US,,USALL
 AWK,"American Water Works Company, Inc. Common Stock",US,,USALL
 AWR,American States Water Company Common Stock,US,,USALL
@@ -558,7 +559,6 @@ BFAM,Bright Horizons Family Solutions Inc. Common Stock,US,,USALL
 BFC,Bank First Corporation - Common Stock,US,,USALL
 BFH,"Bread Financial Holdings, Inc. Common Stock",US,,USALL
 BFLY,"Butterfly Network, Inc. Class A Common Stock",US,,USALL
-BFRI,Biofrontera Inc. - Common Stock,US,,USALL
 BFS,"Saul Centers, Inc. Common Stock",US,,USALL
 BFST,"Business First Bancshares, Inc. - Common Stock",US,,USALL
 BG,Bunge Limited Common Shares,US,,USALL
@@ -593,7 +593,7 @@ BILL,"BILL Holdings, Inc. Common Stock",US,,USALL
 BIO,"Bio-Rad Laboratories, Inc. Class A Common Stock",US,,USALL
 BIO-B,"Bio-Rad Laboratories, Inc. Class B  Common Stock",US,,USALL
 BIOA,"BioAge Labs, Inc. - Common Stock",US,,USALL
-BIPC,Brookfield Infrastructure Corporation Brookfield Infrastructure Corporation,US,,USALL
+BIP,Brookfield Infrastructure Partners Inc. Class A Subordinate Voting Shares,US,,USALL
 BIRD,"Smartbird, Inc. - Class A Common Stock",US,,USALL
 BIRK,Birkenstock Holding plc Ordinary Shares,US,,USALL
 BIVI,BioVie Inc. - Common stock,US,,USALL
@@ -669,9 +669,7 @@ BORR,Borr Drilling Limited Common Shares,US,,USALL
 BOSC,B.O.S. Better Online Solutions - Ordinary Shares,US,,USALL
 BOT,"RoboStrategy, Inc. - Common Stock",US,,USALL
 BOTJ,"Bank of the James Financial Group, Inc. - Common Stock",US,,USALL
-BOW,Bowhead Specialty Holdings Inc. Common Stock,US,,USALL
 BOX,"Box, Inc. Class A Common Stock",US,,USALL
-BOXL,Boxlight Corporation - Class A Common Stock,US,,USALL
 BP,BP p.l.c. Common Stock,US,,USALL
 BPAC,Blueport Acquisition Ltd - Class A Ordinary Shares,US,,USALL
 BPOP,"Popular, Inc. - Common Stock",US,,USALL
@@ -980,6 +978,7 @@ CLVT,Clarivate Plc Ordinary Shares,US,,USALL
 CLW,Clearwater Paper Corporation Common Stock,US,,USALL
 CLWT,Euro Tech Holdings Company Limited - Ordinary Shares,US,,USALL
 CLX,Clorox Company (The) Common Stock,US,,USALL
+CLYD,"Clywedog Therapeutics Holdings, Inc. - Common Stock",US,,USALL
 CLYM,"Climb Bio, Inc. - Common Stock",US,,USALL
 CM,Canadian Imperial Bank of Commerce Common Stock,US,,USALL
 CMBT,CMB.TECH NV Ordinary Shares,US,,USALL
@@ -995,7 +994,6 @@ CMI,Cummins Inc. Common Stock,US,,USALL
 CMND,Clearmind Medicine Inc. - Common Shares,US,,USALL
 CMP,Compass Minerals Intl Inc Common Stock,US,,USALL
 CMPR,Cimpress plc - Ordinary Shares,US,,USALL
-CMPX,"Compass Therapeutics, Inc. - Common Stock",US,,USALL
 CMRC,"Commerce.com, Inc. - Series 1 Common Stock",US,,USALL
 CMRE,Costamare Inc. Common Stock $0.0001 par value,US,,USALL
 CMS,CMS Energy Corporation Common Stock,US,,USALL
@@ -1194,7 +1192,7 @@ CWEN,"Clearway Energy, Inc. Class C Common Stock",US,,USALL
 CWH,"Camping World Holdings, Inc. Class A Common Stock",US,,USALL
 CWK,Cushman & Wakefield Ltd. Common Shares,US,,USALL
 CWST,"Casella Waste Systems, Inc. - Class A Common Stock",US,,USALL
-CWT,California Water Service Group Common Stock,US,,USALL
+CWT,Watermark Utilities Common Stock,US,,USALL
 CX,"Cemex, S.A.B. de C.V. Sponsored ADR",US,,USALL
 CXAI,CXApp Inc. - Class A Common Stock,US,,USALL
 CXDO,"Crexendo, Inc. - Common Stock",US,,USALL
@@ -1259,7 +1257,6 @@ DFDV,DeFi Development Corp. - Common Stock,US,,USALL
 DFH,"Dream Finders Homes, Inc. Class A Common Stock",US,,USALL
 DFIN,"Donnelley Financial Solutions, Inc. Common Stock",US,,USALL
 DFNS,T3 Defense Inc. - Common Stock,US,,USALL
-DFSC,"DEFSEC Technologies Inc. - common stock, no R/S concurrent with offering",US,,USALL
 DFTX,"Definium Therapeutics, Inc.  - Common Shares",US,,USALL
 DG,Dollar General Corporation Common Stock,US,,USALL
 DGICA,"Donegal Group, Inc. - Class A Common Stock",US,,USALL
@@ -1358,7 +1355,6 @@ DUK,Duke Energy Corporation (Holding Company) Common Stock,US,,USALL
 DUKR,DUKE Robotics Corp. - Common Stock,US,,USALL
 DUOL,"Duolingo, Inc. - Class A Common Stock",US,,USALL
 DUOT,"Duos Technologies Group, Inc. - Common Stock",US,,USALL
-DV,"DoubleVerify Holdings, Inc. Common Stock",US,,USALL
 DVA,DaVita Inc. Common Stock,US,,USALL
 DVN,Devon Energy Corporation Common Stock,US,,USALL
 DWSN,Dawson Geophysical Company - Common Stock,US,,USALL
@@ -1380,7 +1376,6 @@ EAT,"Brinker International, Inc. Common Stock",US,,USALL
 EBAY,eBay Inc. - Common Stock,US,,USALL
 EBC,"Eastern Bankshares, Inc. - Common Stock",US,,USALL
 EBF,"Ennis, Inc. Common Stock",US,,USALL
-EBMT,"Eagle Bancorp Montana, Inc. - Common Stock",US,,USALL
 EBON,Ebang International Holdings Inc. - Class A Ordinary Shares,US,,USALL
 EBS,Emergent BioSolutions Inc. Common Stock,US,,USALL
 ECBK,"ECB Bancorp, Inc. - Common Stock",US,,USALL
@@ -1469,6 +1464,7 @@ ENGS,Energys Group Limited - Ordinary Shares,US,,USALL
 ENHA,Enhanced Group Inc. Class A Common Stock,US,,USALL
 ENJ,"Entergy New Orleans, LLC First Mortgage Bonds, 5.0% Series due December 1, 2052",US,,USALL
 ENLT,Enlight Renewable Energy Ltd. - Ordinary Shares,US,,USALL
+ENLV,Enlivex Ltd. - Ordinary Shares,US,,USALL
 ENO,"Entergy New Orleans, LLC First Mortgage Bonds, 5.50% Series due April 1, 2066",US,,USALL
 ENOV,Enovis Corporation Common Stock,US,,USALL
 ENPH,"Enphase Energy, Inc. - Common Stock",US,,USALL
@@ -1556,6 +1552,7 @@ EVMN,"Evommune, Inc. Common Stock",US,,USALL
 EVN,Eaton Vance Municipal Income Trust Common Stock,US,,USALL
 EVR,Evercore Inc. Class A Common Stock,US,,USALL
 EVRG,"Evergy, Inc. - Common Stock",US,,USALL
+EVRL,Everli Global Holdings - Class A Ordinary Shares,US,,USALL
 EVTC,"Evertec, Inc. Common Stock",US,,USALL
 EVTL,Vertical Aerospace Ltd. Ordinary Shares,US,,USALL
 EW,Edwards Lifesciences Corporation Common Stock,US,,USALL
@@ -1588,7 +1585,6 @@ FANG,"Diamondback Energy, Inc. - Common Stock",US,,USALL
 FAST,Fastenal Company - Common Stock,US,,USALL
 FATE,"Fate Therapeutics, Inc. - Common Stock",US,,USALL
 FATN,"FatPipe, Inc. - common stock",US,,USALL
-FBDT,First Breach Inc. - Common Stock,US,,USALL
 FBGL,FBS Global Limited - Ordinary Shares,US,,USALL
 FBIN,"Fortune Brands Innovations, Inc. Common Stock",US,,USALL
 FBIO,"Fortress Biotech, Inc. - Common Stock",US,,USALL
@@ -1609,6 +1605,7 @@ FCDH,Forcendra Holding Limited - Class A Ordinary Shares,US,,USALL
 FCEL,"FuelCell Energy, Inc. - Common Stock",US,,USALL
 FCF,First Commonwealth Financial Corporation Common Stock,US,,USALL
 FCFS,"FirstCash Holdings, Inc. - Common Stock",US,,USALL
+FCHL,Fitness Champs Holdings Limited - Ordinary Shares,US,,USALL
 FCN,"FTI Consulting, Inc. Common Stock",US,,USALL
 FCNCA,"First Citizens BancShares, Inc. - Class A Common Stock",US,,USALL
 FCPT,"Four Corners Property Trust, Inc. Common Stock",US,,USALL
@@ -1696,7 +1693,6 @@ FNF,"Fidelity National Financial, Inc. Common Stock",US,,USALL
 FNKO,"Funko, Inc. - Class A Common Stock",US,,USALL
 FNLC,"First Bancorp, Inc (ME) - Common Stock",US,,USALL
 FNRN,First Northern Community Bancorp - Common stock,US,,USALL
-FNUC,Frontier Nuclear and Minerals Inc. - Common Shares,US,,USALL
 FNV,Franco-Nevada Corporation,US,,USALL
 FNWB,First Northwest Bancorp - Common Stock,US,,USALL
 FNWD,Finward Bancorp - common stock,US,,USALL
@@ -1800,6 +1796,7 @@ GBR,"New Concept Energy, Inc Common Stock",US,,USALL
 GBX,"Greenbrier Companies, Inc. (The) Common Stock",US,,USALL
 GCBC,"Greene Bancorp, Inc. - Common Stock",US,,USALL
 GCGR,General Catalyst Global Resilience Merger Corp. - Class A Ordinary Shares,US,,USALL
+GCL,GCL Global Holdings Ltd - Ordinary Shares,US,,USALL
 GCMG,GCM Grosvenor Inc. - Class A Common Stock,US,,USALL
 GCO,Genesco Inc. Common Stock,US,,USALL
 GCT,GigaCloud Technology Inc - Class A Ordinary Shares,US,,USALL
@@ -1934,7 +1931,7 @@ GRBK,"Green Brick Partners, Inc. Common Stock",US,,USALL
 GRC,Gorman-Rupp Company (The) Common Stock,US,,USALL
 GRCE,"Grace Therapeutics, Inc. - Common Stock",US,,USALL
 GRDN,"Guardian Pharmacy Services, Inc. Class A Common Stock",US,,USALL
-GRDX,GridAI Technologies Corp.  - Common Stock,US,,USALL
+GRDX,GridAI Power Corp. - Common Stock,US,,USALL
 GRI,"GRI Bio, Inc. - Common Stock",US,,USALL
 GRML,Greenland Mines Ltd - Common Stock,US,,USALL
 GRMN,Garmin Ltd. Common Stock (Switzerland),US,,USALL
@@ -2147,7 +2144,6 @@ IAUX,i-80 Gold Corp. Common Shares,US,,USALL
 IBCP,Independent Bank Corporation - Common Stock,US,,USALL
 IBEX,IBEX Limited - Common Share,US,,USALL
 IBG,Innovation Beverage Group Limited - Ordinary Shares,US,,USALL
-IBIO,"iBio, Inc. - Common Stock",US,,USALL
 IBKR,"Interactive Brokers Group, Inc. - Class A Common Stock",US,,USALL
 IBM,International Business Machines Corporation Common Stock,US,,USALL
 IBN,ICICI Bank Limited Common Stock,US,,USALL
@@ -2689,6 +2685,7 @@ MBI,MBIA Inc. Common Stock,US,,USALL
 MBIN,Merchants Bancorp - Common Stock,US,,USALL
 MBLY,Mobileye Global Inc. - Class A Common Stock,US,,USALL
 MBOT,Microbot Medical Inc.  - Common Stock,US,,USALL
+MBRX,"Moleculin Biotech, Inc. - Common Stock",US,,USALL
 MBUU,"Malibu Boats, Inc. - Common Stock",US,,USALL
 MBVI,M3-Brigade Acquisition VI Corp. - Class A Ordinary Shares,US,,USALL
 MBWM,Mercantile Bank Corporation - Common Stock,US,,USALL
@@ -2730,7 +2727,6 @@ MED,MEDIFAST INC Common Stock,US,,USALL
 MEDP,"Medpace Holdings, Inc. - Common Stock",US,,USALL
 MEDS,"DataMeds AI, Inc. - Common Stock",US,,USALL
 MEGI,NYLIM CBRE Global Infrastructure Megatrends Term Fund Common Shares,US,,USALL
-MEGL,Magic Empire Global Limited - Class A Ordinary Shares,US,,USALL
 MEI,"Methode Electronics, Inc. Common Stock",US,,USALL
 MELI,"MercadoLibre, Inc. - Common Stock",US,,USALL
 MENS,Jyong Biotech Ltd. - Ordinary shares,US,,USALL
@@ -2893,11 +2889,11 @@ MTH,Meritage Homes Corporation Common Stock,US,,USALL
 MTN,"Vail Resorts, Inc. Common Stock",US,,USALL
 MTNB,"Matinas Biopharma Holdings, Inc. Common Stock",US,,USALL
 MTNE,CH4 Natural Solutions Corporation Class A Ordinary Shares,US,,USALL
+MTRI,"Mentari Therapeutics, Inc. - Common Stock",US,,USALL
 MTRN,Materion Corporation,US,,USALL
 MTRX,Matrix Service Company - Common Stock,US,,USALL
 MTSI,"MACOM Technology Solutions Holdings, Inc. - Common Stock",US,,USALL
 MTUS,Metallus Inc. Common Shares,US,,USALL
-MTVA,MetaVia Inc.  - Common Stock,US,,USALL
 MTW,"Manitowoc Company, Inc. (The) Common Stock",US,,USALL
 MTX,Minerals Technologies Inc. Common Stock,US,,USALL
 MTZ,"MasTec, Inc. Common Stock",US,,USALL
@@ -3009,7 +3005,6 @@ NHI,"National Health Investors, Inc. Common Stock",US,,USALL
 NHIV,NewHold Investment Corp IV - Class A Ordinary Shares,US,,USALL
 NHP,"National Healthcare Properties, Inc. - Common Stock",US,,USALL
 NHS,Neuberger High Yield Strategies Fund Inc. Common Stock,US,,USALL
-NHTC,Natural Health Trends Corp. - Common Stock,US,,USALL
 NI,NiSource Inc Common Stock,US,,USALL
 NIC,Nicolet Bankshares Inc. Common Stock,US,,USALL
 NIKI,"Niki BioSolutions, Inc. - Common Stock",US,,USALL
@@ -3141,7 +3136,7 @@ NXPL,NextPlat Corp - Common Stock,US,,USALL
 NXRT,"NexPoint Residential Trust, Inc. Common Stock",US,,USALL
 NXST,"Nexstar Media Group, Inc. - Common Stock",US,,USALL
 NXT,Nextpower Inc. - Common Stock,US,,USALL
-NXTC,"NextCure, Inc. - Common Stock",US,,USALL
+NXTS,Nexentis Technologies Inc. - Common Stock,US,,USALL
 NXTT,Next Technology Holding Inc. - Ordinary Shares,US,,USALL
 NYAX,Nayax Ltd. - Ordinary Shares,US,,USALL
 NYC,American Strategic Investment Co. Class A Common Stock,US,,USALL
@@ -3154,13 +3149,13 @@ OBDC,Blue Owl Capital Corporation Common Stock,US,,USALL
 OBE,Obsidian Energy Ltd. Common Shares,US,,USALL
 OBIO,"Orchestra BioMed Holdings, Inc. - Ordinary Shares",US,,USALL
 OBK,"Origin Bancorp, Inc. Common Stock",US,,USALL
+OBMT,"Opportunity Bancorp, Inc. - Common Stock",US,,USALL
 OBT,"Orange County Bancorp, Inc. - Common Stock",US,,USALL
 OBX,"Obsidian Therapeutics, Inc. - Common Stock",US,,USALL
 OC,Owens Corning Inc Common Stock New,US,,USALL
 OCC,Optical Cable Corporation - Common Stock,US,,USALL
 OCFC,OceanFirst Financial Corp. - Common Stock,US,,USALL
 OCG,Oriental Culture Holding LTD - Ordinary Shares,US,,USALL
-OCGN,"Ocugen, Inc. - Common Stock",US,,USALL
 OCS,Oculis Holding AG - Ordinary shares,US,,USALL
 OCTV,Octave Intelligence plc - Class B Ordinary Shares,US,,USALL
 OCUL,"Ocular Therapeutix, Inc. - Common Stock",US,,USALL
@@ -3171,6 +3166,7 @@ ODTX,"Odyssey Therapeutics, Inc. - Common Stock",US,,USALL
 ODYS,Odysight.ai Inc. - Common Stock,US,,USALL
 OEC,Orion S.A. Common Shares,US,,USALL
 OESX,"Orion Energy Systems, Inc. - Common Stock",US,,USALL
+OFAL,OFA Group - Class A Ordinary Shares,US,,USALL
 OFG,OFG Bancorp Common Stock,US,,USALL
 OFIX,Orthofix Medical Inc.  - Common Stock,US,,USALL
 OFLX,"Omega Flex, Inc. - Common Stock",US,,USALL
@@ -3335,7 +3331,6 @@ PCF,High Income Securities Fund Common Stock,US,,USALL
 PCG,Pacific Gas & Electric Co. Common Stock,US,,USALL
 PCM,"PCM Fund, Inc. Common Stock",US,,USALL
 PCOR,"Procore Technologies, Inc. Common Stock",US,,USALL
-PCSA,"Processa Pharmaceuticals, Inc. - Common Stock",US,,USALL
 PCT,"PureCycle Technologies, Inc. - Common stock",US,,USALL
 PCTY,Paylocity Holding Corporation - Common Stock,US,,USALL
 PCVX,"Vaxcyte, Inc. - Common Stock",US,,USALL
@@ -3388,7 +3383,6 @@ PHAT,"Phathom Pharmaceuticals, Inc. - Common Stock",US,,USALL
 PHG,Koninklijke Philips N.V. NY Registry Shares,US,,USALL
 PHI,PLDT Inc. Sponsored ADR,US,,USALL
 PHIN,PHINIA Inc. Common Stock,US,,USALL
-PHIO,Phio Pharmaceuticals Corp. - Common Stock,US,,USALL
 PHM,"PulteGroup, Inc. Common Stock",US,,USALL
 PHOE,Phoenix Asia Holdings Limited - Ordinary Shares,US,,USALL
 PHR,"Phreesia, Inc. Common Stock",US,,USALL
@@ -3687,7 +3681,6 @@ RLAY,"Relay Therapeutics, Inc. - Common Stock",US,,USALL
 RLGT,"Radiant Logistics, Inc. Common Stock",US,,USALL
 RLI,RLI Corp. Common Stock (DE),US,,USALL
 RLMD,"Relmada Therapeutics, Inc. - Common Stock",US,,USALL
-RLYB,Rallybio Corporation - Common Stock,US,,USALL
 RM,Regional Management Corp. Common Stock,US,,USALL
 RMBI,"Richmond Mutual Bancorporation, Inc. - Common Stock",US,,USALL
 RMBS,"Rambus, Inc. - Common Stock",US,,USALL
@@ -3723,8 +3716,6 @@ ROST,"Ross Stores, Inc. - Common Stock",US,,USALL
 RPAY,Repay Holdings Corporation - Class A Common Stock,US,,USALL
 RPC,"Ridgepost Capital, Inc. Class A Common Stock",US,,USALL
 RPD,"Rapid7, Inc. - Common Stock",US,,USALL
-RPGL,Republic Power Group Limited - Class A Ordinary Shares,US,,USALL
-RPID,"Rapid Micro Biosystems, Inc. - Class A Common Stock",US,,USALL
 RPM,RPM International Inc. Common Stock,US,,USALL
 RPRX,Royalty Pharma plc - Class A Ordinary Shares,US,,USALL
 RPT,Rithm Property Trust Inc. Common stock,US,,USALL
@@ -3821,7 +3812,6 @@ SCHL,Scholastic Corporation - Common Stock,US,,USALL
 SCHW,Charles Schwab Corporation (The) Common Stock,US,,USALL
 SCI,Service Corporation International Common Stock,US,,USALL
 SCL,Stepan Company Common Stock,US,,USALL
-SCLX,Scilex Holding Company - Common Stock,US,,USALL
 SCM,Stellus Capital Investment Corporation Common Stock,US,,USALL
 SCNX,"Scienture Holdings, Inc. - Common Stock",US,,USALL
 SCOR,"comScore, Inc. - Common Stock",US,,USALL
@@ -3947,7 +3937,6 @@ SLM,SLM Corporation - Common Stock,US,,USALL
 SLMT,Solmate Infrastructure Public Limited Company - Class B Ordinary Shares,US,,USALL
 SLND,"Southland Holdings, Inc. Common Stock",US,,USALL
 SLNG,"Stabilis Solutions, Inc. - Common Stock",US,,USALL
-SLNH,"Soluna Holdings, Inc. - Common Stock",US,,USALL
 SLQT,"SelectQuote, Inc. Common Stock",US,,USALL
 SLS,"SELLAS Life Sciences Group, Inc.  - Common Stock",US,,USALL
 SLSR,Solaris Resources Inc. Common Shares,US,,USALL
@@ -4036,7 +4025,6 @@ SPTX,"Seaport Therapeutics, Inc. - Common Stock",US,,USALL
 SPWH,"Sportsman's Warehouse Holdings, Inc. - Common Stock",US,,USALL
 SPXC,"SPX Technologies, Inc. Common Stock",US,,USALL
 SPXX,Nuveen S&P 500 Dynamic Overwrite Fund,US,,USALL
-SQFT,"Presidio Property Trust, Inc. - Class A Common Stock",US,,USALL
 SQM,Sociedad Quimica y Minera S.A. Common Stock,US,,USALL
 SR,Spire Inc. Common Stock,US,,USALL
 SRAD,Sportradar Group AG - Class A Ordinary Shares,US,,USALL
@@ -4136,7 +4124,6 @@ SXC,"SunCoke Energy, Inc. Common Stock",US,,USALL
 SXI,Standex International Corporation Common Stock,US,,USALL
 SXT,Sensient Technologies Corporation Common Stock,US,,USALL
 SXTC,"China SXT Pharmaceuticals, Inc. - Class A Ordinary Shares",US,,USALL
-SXTP,"60 Degrees Pharmaceuticals, Inc. - Common Stock",US,,USALL
 SYBT,"Stock Yards Bancorp, Inc. - Common Stock",US,,USALL
 SYF,Synchrony Financial Common Stock,US,,USALL
 SYK,Stryker Corporation Common Stock,US,,USALL
@@ -4426,8 +4413,6 @@ UNCY,"Unicycive Therapeutics, Inc. - Common Stock",US,,USALL
 UNF,Unifirst Corporation Common Stock,US,,USALL
 UNM,Unum Group Common Stock,US,,USALL
 UNP,Union Pacific Corporation Common Stock,US,,USALL
-UONE,"Urban One, Inc.  - Class A Common Stock",US,,USALL
-UONEK,"Urban One, Inc.  - Class D Common Stock",US,,USALL
 UP,Wheels Up Experience Inc. Class A Common Stock,US,,USALL
 UPB,"Upstream Bio, Inc. - Common Stock",US,,USALL
 UPBD,"Upbound Group, Inc. - Common Stock",US,,USALL
@@ -4485,9 +4470,9 @@ VEL,"Velocity Financial, Inc. Common Stock",US,,USALL
 VELO,"Velo3D, Inc. - Common stock",US,,USALL
 VENU,Venu Holding Corporation Common Stock,US,,USALL
 VERA,"Vera Therapeutics, Inc. - Class A Common Stock",US,,USALL
-VERI,"Veritone, Inc. - Common Stock",US,,USALL
 VERU,Veru Inc. - Common Stock,US,,USALL
 VERX,"Vertex, Inc. - Class A Common Stock",US,,USALL
+VESI,"Vesicor Therapeutics Holdings, Inc. - Class A Ordinary Shares",US,,USALL
 VET,Vermilion Energy Inc. Common (Canada),US,,USALL
 VFC,V.F. Corporation Common Stock,US,,USALL
 VFF,"Village Farms International, Inc. - Common Shares",US,,USALL
@@ -4725,6 +4710,7 @@ XHR,"Xenia Hotels & Resorts, Inc. Common Stock",US,,USALL
 XIII,Churchill Capital Corp XIII - Class A Ordinary Shares,US,,USALL
 XLAB,Exascale Labs Holdings Inc. - Class A Common Stock,US,,USALL
 XLO,"Xilio Therapeutics, Inc. - Common Stock",US,,USALL
+XMAX,"XMAX, Inc. - Common Stock",US,,USALL
 XMTR,"Xometry, Inc. - Class A Common Stock",US,,USALL
 XNCR,"Xencor, Inc. - Common Stock",US,,USALL
 XNDU,Xanadu Quantum Technologies Limited - Class B Subordinate Voting Shares,US,,USALL
