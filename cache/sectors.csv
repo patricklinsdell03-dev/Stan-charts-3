@@ -129,6 +129,7 @@ AGPU,Technology,0
 AGRO,Consumer Defensive,0
 AGRZ,Consumer Defensive,0
 AGX,Industrials,0
+AGXI,Industrials,0
 AGYS,Technology,0
 AHCO,Healthcare,0
 AHMA,Consumer Cyclical,0
@@ -759,6 +760,7 @@ CAAP,Industrials,0
 CAAS,Consumer Cyclical,0
 CABA,Healthcare,0
 CABO,Communication Services,0
+CABR,Healthcare,0
 CAC,Financial Services,0
 CACC,Financial Services,0
 CADL,Healthcare,0
@@ -1008,6 +1010,7 @@ COPL,Financial Services,0
 COPR,Basic Materials,0
 CORT,Healthcare,0
 CORZ,Technology,0
+COSM,Healthcare,0
 COSO,Financial Services,0
 COTY,Consumer Defensive,0
 COUR,Consumer Defensive,0
@@ -1369,6 +1372,7 @@ ELMT,Industrials,0
 ELOG,Industrials,0
 ELOX,Healthcare,0
 ELPW,Industrials,0
+ELRY,Industrials,0
 ELTK,Technology,0
 ELTX,Healthcare,0
 ELVA,Industrials,0
@@ -1533,6 +1537,7 @@ FDMM,Financial Services,0
 FDMT,Healthcare,0
 FDSB,Financial Services,0
 FDUS,Financial Services,0
+FDVS,__FAILED__,1
 FEAM,Basic Materials,0
 FEIM,Technology,0
 FELE,Industrials,0
@@ -1950,6 +1955,7 @@ HGTY,Financial Services,0
 HHH,Real Estate,0
 HHS,Industrials,0
 HIFS,Financial Services,0
+HIHO,Industrials,0
 HIND,Healthcare,0
 HIO,Financial Services,0
 HIPO,Financial Services,0
@@ -2199,6 +2205,7 @@ IRWD,Healthcare,0
 ISBA,Financial Services,0
 ISD,Financial Services,0
 ISOU,Energy,0
+ISPC,Healthcare,0
 ISPR,Consumer Defensive,0
 ISTR,Financial Services,0
 ITG,Industrials,0
@@ -2452,6 +2459,7 @@ LNZA,Industrials,0
 LOAN,Real Estate,0
 LOAR,Industrials,0
 LOB,Financial Services,0
+LOBO,Consumer Cyclical,0
 LOCL,Consumer Defensive,0
 LOCO,Consumer Cyclical,0
 LODE,Basic Materials,0
@@ -2700,6 +2708,7 @@ MSGS,Communication Services,0
 MSGY,Industrials,0
 MSLE,Healthcare,0
 MSN,Technology,0
+MSS,Consumer Defensive,0
 MSTR,Technology,0
 MT,Basic Materials,0
 MTA,Basic Materials,0
@@ -2830,6 +2839,7 @@ NKSH,Financial Services,0
 NKTR,Healthcare,0
 NKTX,Healthcare,0
 NL,Industrials,0
+NLST,Technology,0
 NLY-F,__FAILED__,1
 NMAD,Industrials,0
 NMAX,Communication Services,0
@@ -2883,6 +2893,7 @@ NTB,Financial Services,0
 NTCL,Technology,0
 NTCT,Technology,0
 NTGR,Technology,0
+NTH,Basic Materials,0
 NTHI,Healthcare,0
 NTIC,Basic Materials,0
 NTIP,Industrials,0
@@ -2921,6 +2932,7 @@ NWFL,Financial Services,0
 NWL,Consumer Defensive,0
 NWN,Utilities,0
 NWPX,Basic Materials,0
+NWTG,Consumer Cyclical,0
 NX,Industrials,0
 NXAT,Industrials,0
 NXB,Consumer Cyclical,0
@@ -3012,6 +3024,7 @@ OPHI,Healthcare,0
 OPK,Healthcare,0
 OPLN,Consumer Cyclical,0
 OPNW,Technology,0
+OPRA,Communication Services,0
 OPRT,Financial Services,0
 OPRX,Healthcare,0
 OPTH,Healthcare,0
@@ -3095,6 +3108,7 @@ PBI,Industrials,0
 PBLS,Healthcare,0
 PBM,Healthcare,0
 PBR,Energy,0
+PBT,Energy,0
 PBYI,Healthcare,0
 PC,Industrials,0
 PCB,Financial Services,0
@@ -3185,7 +3199,9 @@ PLUT,Financial Services,0
 PLX,Healthcare,0
 PLXS,Technology,0
 PLYX,Healthcare,0
+PMA,Industrials,0
 PMAX,Financial Services,0
+PMCB,Healthcare,0
 PMI,Healthcare,0
 PMN,Healthcare,0
 PMTS,Financial Services,0
@@ -3320,6 +3336,7 @@ QXO,Industrials,0
 RACC,Financial Services,0
 RACD,Financial Services,0
 RACE,Consumer Cyclical,0
+RACV,Financial Services,0
 RAIL,Industrials,0
 RAL,Technology,0
 RAMP,Technology,0
@@ -3420,6 +3437,7 @@ RMNI,Technology,0
 RMR,Real Estate,0
 RMT,Financial Services,0
 RMTI,Healthcare,0
+RMTX,Healthcare,0
 RNA,Healthcare,0
 RNAC,Healthcare,0
 RNAZ,Healthcare,0
@@ -3429,6 +3447,7 @@ RNST,Financial Services,0
 RNTZ,Technology,0
 RNW,Utilities,0
 RNXT,Healthcare,0
+ROAD,Industrials,0
 ROC,__FAILED__,1
 ROCK,Industrials,0
 ROG,Technology,0
@@ -3781,6 +3800,7 @@ SUJA,Consumer Defensive,0
 SUNB,Industrials,0
 SUNE,Technology,0
 SUNS,Real Estate,0
+SUPA,Communication Services,0
 SUPN,Healthcare,0
 SUPX,Technology,0
 SVA,__FAILED__,1
@@ -4046,6 +4066,7 @@ UPBD,Technology,0
 UPC,Healthcare,0
 UPST,Financial Services,0
 UPWK,Communication Services,0
+UPXI,Communication Services,0
 URBN,Consumer Cyclical,0
 URG,Energy,0
 URGN,Healthcare,0
@@ -4075,6 +4096,7 @@ UWMC,Financial Services,0
 UZX,Consumer Cyclical,0
 VABK,Financial Services,0
 VAC,Consumer Cyclical,0
+VAI,Industrials,0
 VALU,Financial Services,0
 VANI,Healthcare,0
 VATE,Industrials,0
@@ -4277,6 +4299,7 @@ XBIO,Healthcare,0
 XBIT,Healthcare,0
 XBP,Technology,0
 XCH,Industrials,0
+XCUR,Healthcare,0
 XE,Industrials,0
 XELB,Consumer Cyclical,0
 XENE,Healthcare,0
